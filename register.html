@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookNest | Register & Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="top-bar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">📖 <div>BookNest<span>BOOKSTORE</span></div></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Categories</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="register.html" class="active">Register / Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="register-section">
+    <div class="register-card">
+      <!-- Left Illustration Side -->
+      <div class="register-left">
+        <div class="register-logo-badge">⚡</div>
+        <img src="images/register-illustration.png"
+             onerror="this.src='https://cdni.iconscout.com/illustration/premium/thumb/online-registration-illustration-download-in-svg-png-gif-file-formats--sign-up-user-account-pack-business-illustrations-4609461.png'"
+             alt="Register Illustration" />
+      </div>
+
+      <!-- Right Form Side -->
+      <div class="register-right">
+        <h2>Register</h2>
+        <p>Create an Account to access all the features.</p>
+
+        <form onsubmit="event.preventDefault(); alert('Account registered successfully on BookNest!');">
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" placeholder="First Name" required />
+            </div>
+            <div class="form-group">
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" placeholder="Last Name" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="regEmail">Email</label>
+            <input type="email" id="regEmail" placeholder="Email" required />
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="regPass">Password</label>
+              <input type="password" id="regPass" placeholder="Password" required />
+            </div>
+            <div class="form-group">
+              <label for="confirmPass">Confirm Password</label>
+              <input type="password" id="confirmPass" placeholder="Confirm Password" required />
+            </div>
+          </div>
+
+          <button type="submit" class="btn-orange">REGISTER</button>
+
+          <div class="divider">─── OR ───</div>
+
+          <div class="social-row">
+            <a href="#" class="social-btn" title="Facebook" style="color:#1877f2;">f</a>
+            <a href="#" class="social-btn" title="Google" style="color:#ea4335;">G</a>
+          </div>
+
+          <p class="login-note">
+            Already have an Account? <a href="#login" onclick="alert('Login form can be connected here.');">LOGIN</a>
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-bottom">
+      &copy; 2025 BookNest Bookstore | All Rights Reserved
+    </div>
+  </footer>
+
+</body>
+</html>

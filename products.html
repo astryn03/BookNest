@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookNest | Products and Categories</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="top-bar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">📖 <div>BookNest<span>BOOKSTORE</span></div></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html" class="active">Categories</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="register.html">Register / Login</a></li>
+        </ul>
+      </nav>
+      <div class="nav-search">
+        <input type="text" placeholder="Search books, authors..." />
+      </div>
+    </div>
+  </header>
+
+  <!-- Browse Banner -->
+  <section class="browse-banner">
+    <div class="container">
+      <h2>Browse BookStore</h2>
+      <form class="browse-search" onsubmit="event.preventDefault(); alert('Searching catalog...');">
+        <input type="text" placeholder="Search books by name, genre and etc..." />
+        <button type="submit">🔍</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Tabs -->
+  <div class="browse-tabs">
+    <div class="container tabs-flex">
+      <a href="#new-release" class="active">New Release</a>
+      <a href="#best-seller">Best Seller Books</a>
+      <a href="#curated">Curated</a>
+    </div>
+  </div>
+
+  <!-- Main Layout -->
+  <div class="container products-layout">
+    <!-- Sidebar -->
+    <aside>
+      <div class="sidebar-box">
+        <h4>Categories</h4>
+        <ul class="sidebar-list">
+          <li><a href="#">Fiction</a></li>
+          <li><a href="#">Non Fiction</a></li>
+          <li><a href="#">Biography</a></li>
+          <li><a href="#">History</a></li>
+          <li><a href="#">Science</a></li>
+          <li><a href="#">Learning</a></li>
+          <li><a href="#">New Release</a></li>
+          <li><a href="#">Best Seller Books</a></li>
+        </ul>
+      </div>
+
+      <div class="sidebar-box">
+        <h4>Book Type</h4>
+        <label class="checkbox-label"><input type="checkbox" /> eBook</label>
+        <label class="checkbox-label"><input type="checkbox" checked /> Print Book</label>
+        <label class="checkbox-label"><input type="checkbox" /> Both</label>
+      </div>
+
+      <div class="sidebar-box">
+        <h4>Language</h4>
+        <label class="checkbox-label"><input type="checkbox" checked /> English</label>
+        <label class="checkbox-label"><input type="checkbox" /> Urdu</label>
+        <label class="checkbox-label"><input type="checkbox" /> French</label>
+        <label class="checkbox-label"><input type="checkbox" /> German</label>
+        <label class="checkbox-label"><input type="checkbox" /> Arabic</label>
+      </div>
+    </aside>
+
+    <!-- Products Content -->
+    <main>
+      <div class="section-header">
+        <h3 class="section-title">BROWSE CATEGORIES</h3>
+      </div>
+
+      <div class="browse-cat-cards">
+        <a href="#new-release" class="browse-cat-card" style="background-image:url('https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=500&q=80');">
+          <span>Learning</span>
+        </a>
+        <a href="#new-release" class="browse-cat-card" style="background-image:url('https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=500&q=80');">
+          <span>Science</span>
+        </a>
+        <a href="#new-release" class="browse-cat-card" style="background-image:url('https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d?auto=format&fit=crop&w=500&q=80');">
+          <span>Mystery</span>
+        </a>
+        <a href="#new-release" class="browse-cat-card" style="background:#2bb3b1;">
+          <span>Show All Books</span>
+        </a>
+      </div>
+
+      <!-- New Release -->
+      <div id="new-release" class="section-header">
+        <h3 class="section-title">NEW RELEASE</h3>
+        <a href="#" class="view-all">See All New Releases</a>
+      </div>
+
+      <div class="books-grid" style="margin-bottom:40px;">
+        <div class="book-card">
+          <img src="images/book1.jpg" onerror="this.src='https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=500&q=80'" alt="Keepers" />
+          <div class="book-info">
+            <h4>Keepers</h4>
+            <p class="book-author">By Lee Vinsder</p>
+            <p class="book-price">$13.22</p>
+          </div>
+        </div>
+        <div class="book-card">
+          <img src="images/book2.jpg" onerror="this.src='https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=500&q=80'" alt="Gone Missing" />
+          <div class="book-info">
+            <h4>Gone Missing</h4>
+            <p class="book-author">By Cary Seyferth</p>
+            <p class="book-price">$13.22</p>
+          </div>
+        </div>
+        <div class="book-card">
+          <img src="images/book3.jpg" onerror="this.src='https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&w=500&q=80'" alt="World of Abstract Art" />
+          <div class="book-info">
+            <h4>The World Of Abstract Art</h4>
+            <p class="book-author">By Lee Vinsder</p>
+            <p class="book-price">$13.22</p>
+          </div>
+        </div>
+        <div class="book-card">
+          <img src="images/book4.jpg" onerror="this.src='https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=500&q=80'" alt="The Carnivore Cook Book" />
+          <div class="book-info">
+            <h4>The Carnivore Cook Book</h4>
+            <p class="book-author">By Lee Vinsder</p>
+            <p class="book-price">$13.22</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Best Seller -->
+      <div id="best-seller" class="section-header">
+        <h3 class="section-title">BEST SELLER BOOKS</h3>
+        <a href="#" class="view-all">See All Best Sellers</a>
+      </div>
+
+      <div class="books-grid">
+        <div class="book-card">
+          <img src="images/book5.jpg" onerror="this.src='https://images.unsplash.com/photo-1495640388908-05fa85288e61?auto=format&fit=crop&w=500&q=80'" alt="Atomic Habits" />
+          <div class="book-info">
+            <h4>Atomic Habits</h4>
+            <p class="book-author">By James Clear</p>
+            <p class="book-price">$18.99</p>
+          </div>
+        </div>
+        <div class="book-card">
+          <img src="images/book6.jpg" onerror="this.src='https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=500&q=80'" alt="Rich Dad Poor Dad" />
+          <div class="book-info">
+            <h4>Rich Dad Poor Dad</h4>
+            <p class="book-author">By Robert Kiyosaki</p>
+            <p class="book-price">$12.50</p>
+          </div>
+        </div>
+        <div class="book-card">
+          <img src="images/book7.jpg" onerror="this.src='https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&fit=crop&w=500&q=80'" alt="The Alchemist" />
+          <div class="book-info">
+            <h4>The Alchemist</h4>
+            <p class="book-author">By Paulo Coelho</p>
+            <p class="book-price">$11.99</p>
+          </div>
+        </div>
+        <div class="book-card">
+          <img src="images/book8.jpg" onerror="this.src='https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=500&q=80'" alt="Thinking Fast and Slow" />
+          <div class="book-info">
+            <h4>Thinking, Fast and Slow</h4>
+            <p class="book-author">By Daniel Kahneman</p>
+            <p class="book-price">$17.00</p>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-bottom">
+      &copy; 2025 BookNest Bookstore | All Rights Reserved
+    </div>
+  </footer>
+
+</body>
+</html>
